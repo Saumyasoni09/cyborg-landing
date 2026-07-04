@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyborg Techfest 2026</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+    body{background:#0a0a0f;color:#fff;overflow-x:hidden;}
+    
+    /* Neon Grid Background */
+    body::before{
+      content:'';position:fixed;top:0;left:0;width:100%;height:100%;
+      background: 
+        linear-gradient(#00f5ff22 1px,transparent 1px),
+        linear-gradient(90deg,#00f5ff22 1px,transparent 1px);
+      background-size:50px 50px;
+      z-index:-1;
+    }
+    
+    .hero{
+      height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;
+      text-align:center;padding:20px;
+      background: radial-gradient(circle at center, #00f5ff11 0%, transparent 70%);
+    }
+    
+    .hero h1{
+      font-size:3.5rem;color:#00f5ff;text-shadow:0 0 20px #00f5ff;
+      margin-bottom:20px;animation:glow 2s infinite alternate;
+    }
+    
+    @keyframes glow{from{text-shadow:0 0 10px #00f5ff;}to{text-shadow:0 0 30px #ff00ff;}}
+    
+    .hero p{font-size:1.2rem;color:#aaa;margin-bottom:30px;max-width:600px;}
+    
+    .btn{
+      padding:15px 40px;background:linear-gradient(90deg,#00f5ff,#ff00ff);
+      border:none;border-radius:50px;color:#000;font-weight:bold;font-size:1.1rem;
+      cursor:pointer;transition:0.3s;text-decoration:none;display:inline-block;
+    }
+    .btn:hover{transform:scale(1.1);box-shadow:0 0 30px #00f5ff;}
+    
+    .section{padding:80px 20px;text-align:center;}
+    .cards{display:flex;gap:30px;justify-content:center;flex-wrap:wrap;margin-top:40px;}
+    .card{
+      background:#1a1a2e;padding:30px;border-radius:15px;border:1px solid #00f5ff44;
+      width:300px;transition:0.3s;
+    }
+    .card:hover{transform:translateY(-10px);box-shadow:0 0 30px #00f5ff55;}
+    .card h3{color:#00f5ff;margin-bottom:15px;}
+    
+    footer{padding:30px;text-align:center;color:#555;border-top:1px solid #222;}
+  </style>
+</head>
+<body>
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <h1>CYBORG TECHFEST 2026</h1>
+    <p>The Future is Here. Join India's Largest Tech Festival by IIT Bombay. 
+       AI, Robotics, Hackathons & More!</p>
+    <a href="#" class="btn">REGISTER NOW</a>
+  </div>
+
+  <!-- ABOUT SECTION -->
+  <div class="section">
+    <h2 style="font-size:2.5rem;color:#ff00ff;margin-bottom:20px;">ABOUT TECHFEST</h2>
+    <p style="color:#aaa;max-width:700px;margin:auto;">
+      Techfest is Asia's Largest Science and Technology Festival. 
+      Be a part of 3 days of innovation, learning, and competition.
+    </p>
+  </div>
+
+  <!-- EVENTS SECTION -->
+  <div class="section">
+    <h2 style="font-size:2.5rem;color:#00f5ff;margin-bottom:20px;">FLAGSHIP EVENTS</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>🤖 AI Challenge</h3>
+        <p>Build GenAI solutions for real world problems. 5 Lakh prize pool!</p>
+      </div>
+      <div class="card">
+        <h3>🚀 RoboWars</h3>
+        <p>Design and battle the most powerful robots.</p>
+      </div>
+      <div class="card">
+        <h3>💻 Hackathon</h3>
+        <p>36 hours to build the next big startup idea.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    Made with 💜 by Saumya | College Ambassador | Techfest IIT Bombay 2026
+  </footer>
+</body>
+</html>
